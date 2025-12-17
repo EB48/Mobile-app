@@ -1,28 +1,35 @@
-<strong> **DO NOT DISTRIBUTE OR PUBLICLY POST SOLUTIONS TO THESE LABS. MAKE ALL FORKS OF THIS REPOSITORY WITH SOLUTION CODE PRIVATE. PLEASE REFER TO THE STUDENT CODE OF CONDUCT AND ETHICAL EXPECTATIONS FOR COLLEGE OF INFORMATION TECHNOLOGY STUDENTS FOR SPECIFICS. ** </strong>
+### Title: Vacation Planner
 
-# WESTERN GOVERNORS UNIVERSITY 
-## D308 – MOBILE APPLICATION DEVELOPMENT (ANDROID)
-Welcome to Mobile Application Development (Android)! This is an opportunity for students to create page layouts with clean navigation, design mobile application infrastructure and user interfaces, develop secure database-backed mobile applications in an object-oriented language, document solutions for application requirements with storyboards and emulators, articulate challenges in the development process, and describe alternatives methods in overcoming mobile application development problems. 
+### Purpose: 
 
-FOR SPECIFIC TASK INSTRUCTIONS AND REQUIREMENTS FOR THIS ASSESSMENT, PLEASE REFER TO THE COURSE PAGE.
-## BASIC INSTRUCTIONS
-For this assessment, you have an opportunity to test your competency as a mobile application developer. Your understanding of mobile application structure and design will help you to develop applications to meet customer requirements. This task will allow you to demonstrate your ability to apply the skills learned in the course.
+This app is great for planning vacations. The user can save vacations and excursions to the vacation. All details of the vacation are saved and can be viewed at any time.
 
-## SUPPLEMENTAL RESOURCES 
-1.	How to clone a project to Android Studio using Git?
+### How to operate the application:
 
-> Ensure that Android Studio and Git are installed on your system.  New Project, Get from VCS button or the File/New/Project from Version Control. This will open a window  with a prompt to clone the project. Save it in a safe location for the directory and press clone. IntelliJ will prompt you for your credentials. Enter in your WGU Credentials and the project will be cloned onto your local machine.
+1. Click on the 'Enter' button on the Home page
 
-2. How to create a branch and start Development?
+2. Click the plus button on the Vacation List page in order to add a vacation
 
-- GitLab method
-> Press the '+' button located near your branch name. In the dropdown list, press the 'New branch' button. This will allow you to create a name for your branch. Once the branch has been named, you can select 'Create Branch' to push the branch to your repository.
+3. Type in the vacation name and hotel. Select dates by clicking on the 'Start date' and 'end date'. Make sure the end date is after the start date or you will not be able to save the vacation.
 
-- Android Studio method
-> In Android Studio, Go to the 'Git' button on the top toolbar. Select the new branch option and create a name for the branch. Make sure checkout branch is selected and press create. You can now add a commit message and push the new branch to the local repo.
+4. Click on the three dotted menu on the top right corner and select 'Save Vacation' in order to save the vacation details. The app will go back to the Vacation List page and you will see your vacation name saved. (Add as many vacations as you want. Scroll within the list view to see all vacations.)
 
-## SUPPORT
-If you need additional support, please navigate to the course page and reach out to your course instructor.
-## FUTURE USE
-Take this opportunity to create or add to a simple resume portfolio to highlight and showcase your work for future use in career search, experience, and education!
+5. Click on the saved vacation name and the app will go to the vacation details page. Here are some of the options on this page:
+   - to update the vacation, make changes to any details such as the name, hotel or dates and select 'Save Vacation' from the menu and the updates will be saved.
+   - Select 'Delete Vacation' from the menu in order to delete the vacation. The vacation must not have any excursions saved to it in order to be deleted.
+   - Select 'Alert' from the menu so that the app will notify you the vacation start date and the vacation end date on those dates. (Vacation must be saved. You need to select dates in order to alert.)
+   - Select 'Share' from the menu so that you can send the vacation details to anyone.
 
+6. After saving a vacation, click on the plus button on the vacation details page and the app will go to the excursion details page. Type in the excursion name and click on the 'Enter Date' button to select a date. The date must be within the range of the start and end dates of the vacation. (Vacation must be saved before adding any excursions.)
+
+7. Click on the three dotted menu on the top right corner and select "Save Excursion". The app will go back to the vacation details page and you will see your excursion saved. (Add as many excursions as you want. Scroll within the list view to see all excursions.)
+
+8. Click on the saved excursion name on the excursion details page. Here are some of the options on this page:
+    - To update the excursion, make changes to the excursion name and date. Select 'Save Excursion' from the menu and the changes will be saved.
+    - Select 'Alert' from the menu to have the app notify you the date of the excursion. (Excursion must be saved and you need to select a date in order to alert.)
+    - Select 'Delete Excursion' from the menu to delete the excursion.
+
+### Android Version:
+
+Minimum SDK: Android 8.0, API level 26
+Target SDK: Android 16.0, API level 36
