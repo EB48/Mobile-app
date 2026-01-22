@@ -1,7 +1,7 @@
 ### Title: Vacation Planner
 
 ### Purpose: 
-
+ 
 This app is great for planning vacations. The user can save vacations and excursions to the vacation. All details of the vacation are saved and can be viewed at any time.
 
 ### How to operate the application:
